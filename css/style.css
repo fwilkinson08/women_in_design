@@ -48,7 +48,7 @@ blockquote {
 
 /*-- navigation --*/
 
-*{
+* {
     box-sizing: border-box;
 }
 
@@ -127,15 +127,12 @@ nav a {
     padding: 3rem 0;
 }
 
-.book ul {
-    padding-left: 0;
-    list-style-type: none;
+.orange {
+    background: #C49C79;
+    width: 100%;
+    max-width: none;
+    padding: 3rem 10%; /* Matches the 80% width look for your text */
 }
-
-.books li {
-    padding-bottom: 1rem;
-}
-
 
 footer {
     background: #957082;
